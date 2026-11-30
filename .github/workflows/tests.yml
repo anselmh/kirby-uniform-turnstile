@@ -12,7 +12,8 @@ jobs:
       fail-fast: false
       matrix:
         php: ['8.4', '8.5']
-    name: PHP ${{ matrix.php }}
+        kirby: ['5', '6']
+    name: PHP ${{ matrix.php }} / Kirby ${{ matrix.kirby }}
     steps:
       - uses: actions/checkout@v4
       - uses: shivammathur/setup-php@v2
@@ -20,4 +21,5 @@ jobs:
           php-version: ${{ matrix.php }}
           coverage: none
       - run: composer install --no-interaction --prefer-dist
+      - run: composer require --dev --no-interaction --prefer-dist -W "getkirby/cms:^${{ matrix.kirby }}.0"
       - run: composer test

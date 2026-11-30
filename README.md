@@ -4,7 +4,7 @@
 
 A [Kirby](https://getkirby.com/) plugin implementing a [Cloudflare Turnstile](https://developers.cloudflare.com/turnstile/) guard for the [Uniform](https://github.com/mzur/kirby-uniform) plugin.
 
-**Requirements:** Kirby 5+, PHP 8.4+, Uniform 5.7+.
+**Requirements:** Kirby 5.x | 6.x, PHP 8.4+, Uniform 5.x | 6.x.
 
 ## Installation
 
